@@ -1,4 +1,3 @@
-# Milano-Bicocca HH studies
 
 ## open tasks
 
