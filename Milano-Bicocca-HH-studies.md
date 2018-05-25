@@ -1,5 +1,10 @@
 # ongoing tasks
 
+* identification of the best variables at LHE level
+* study of performances after artificial smearing
+* development of a neural network to separate signal from bkg at LHE level
+* identification of the trigger paths for the analysis
+
 # available samples
 
 | sample        | cross-section | LHE file location  |
