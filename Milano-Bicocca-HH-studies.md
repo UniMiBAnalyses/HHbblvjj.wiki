@@ -1,6 +1,6 @@
 # ongoing tasks
 
-* [testing](testing.md) identification of the best variables for the SM signal search at LHE level
+* identification of the best variables for the SM signal search at LHE level
 * study of performances for the SM signal after artificial smearing
 * development of a neural network to separate the SM signal from bkg at LHE level
 * identification of the trigger paths for the analysis
