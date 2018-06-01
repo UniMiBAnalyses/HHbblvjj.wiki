@@ -1,3 +1,7 @@
+# useful links
+
+ * [introduction to LHE files](https://www.dropbox.com/s/31dld1o4927b83t/LHEreading.pdf?dl=0)
+
 # ongoing tasks
 
 * [identification of the best variables for the SM signal search at LHE level](https://github.com/UniMiBAnalyses/HHbblvjj/wiki/Best-Variables-and-Toy-Simulation)
