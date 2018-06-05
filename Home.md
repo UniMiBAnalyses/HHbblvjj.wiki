@@ -5,7 +5,7 @@
 # ongoing tasks
 
 * [identification of the best variables for the SM signal search at LHE level](https://github.com/UniMiBAnalyses/HHbblvjj/wiki/Best-Variables-and-Toy-Simulation)
-* study of performances for the SM signal after artificial smearing
+* [study of performances for the SM signal after artificial smearing](https://github.com/UniMiBAnalyses/HHbblvjj/wiki/study-of-performances-for-the-SM-signal-after-artificial-smearing)
 * development of a neural network to separate the SM signal from bkg at LHE level
 * identification of the trigger paths for the analysis
 
