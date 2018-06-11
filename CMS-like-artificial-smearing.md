@@ -2,7 +2,7 @@ The jet energy resolution (JER) is measured in the CMS events as a function of e
 Rho is a measurement of the quantity of additional energy deposited in a jet by the pile-up.
 
 The resolution is parametrised with a continuous function with respect to the jet pT, and the coefficients of the continuous function vary in bins of eta and rho.
-One file containing values for this parameterisation can be found [here](https://github.com/UniMiBAnalyses/HHbblvjj/blob/master/JetResolReading/JERfile.txt), while some code to read it and use it in in [https://github.com/UniMiBAnalyses/HHbblvjj/tree/master/JetResolReading](here).
+One file containing values for this parameterisation can be found [here](https://github.com/UniMiBAnalyses/HHbblvjj/blob/master/JetResolReading/JERfile.txt), while some code to read it and use it in [here](https://github.com/UniMiBAnalyses/HHbblvjj/tree/master/JetResolReading).
 
 The files are the following:
  * JERfile.txt is the input information
