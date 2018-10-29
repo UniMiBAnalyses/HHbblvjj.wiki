@@ -7,3 +7,4 @@
 4. Selected variables are fitted by a polynomial function and then used for a Toy MC simulation to evaluate the number of SM signal events and its uncertainty. 
 5. Variables are ranked considering the relative uncertainty that they guarantee on signal events. Different luminosities are taken into account.  
  
+Results available in Giacomo Magni's bachelor thesis, at this [link](http://govoni.web.cern.ch/govoni/tesi/docs/Giacomo_Magni_Tesi.pdf)
